@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-label="Calculator">
+      <section class="display">
+        <div class="display__history" id="history">&nbsp;</div>
+        <div class="display__current" id="display" aria-live="polite">0</div>
+      </section>
+
+      <div class="keys" id="keys">
+        <button class="key key--function" data-key="clear" aria-label="Clear">AC</button>
+        <button class="key key--function" data-key="backspace" aria-label="Backspace">⌫</button>
+        <button class="key key--operator" data-key="/" aria-label="Divide">÷</button>
+        <button class="key key--operator" data-key="*" aria-label="Multiply">×</button>
+
+        <button class="key" data-key="7">7</button>
+        <button class="key" data-key="8">8</button>
+        <button class="key" data-key="9">9</button>
+        <button class="key key--operator" data-key="-" aria-label="Subtract">−</button>
+
+        <button class="key" data-key="4">4</button>
+        <button class="key" data-key="5">5</button>
+        <button class="key" data-key="6">6</button>
+        <button class="key key--operator" data-key="+" aria-label="Add">+</button>
+
+        <button class="key" data-key="1">1</button>
+        <button class="key" data-key="2">2</button>
+        <button class="key" data-key="3">3</button>
+        <button class="key key--equals" data-key="=" aria-label="Equals">=</button>
+
+        <button class="key key--zero" data-key="0">0</button>
+        <button class="key" data-key="." aria-label="Decimal point">.</button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
